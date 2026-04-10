@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Run Contract",
+  "type": "object",
+  "required": ["run_id", "case_id", "task_id", "phase", "task_type", "status"],
+  "properties": {
+    "run_id": { "type": "string" },
+    "case_id": { "type": "string" },
+    "task_id": { "type": "string" },
+    "phase": {
+      "type": "string",
+      "enum": ["deploy", "validate", "review"]
+    },
+    "task_type": { "type": "string" },
+    "status": {
+      "type": "string",
+      "enum": ["pending", "waiting_for_agent", "result_ready", "consumed", "failed"]
+    },
+    "retry_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "retry_scope": {
+      "type": "string",
+      "enum": ["none", "deploy", "blackbox", "whitebox"]
+    },
+    "escalation_level": {
+      "type": "string",
+      "enum": ["none", "blackbox", "whitebox", "manual-review"]
+    },
+    "instruction_path": { "type": "string" },
+    "result_path": { "type": "string" },
+    "started_at": { "type": "string" },
+    "finished_at": { "type": "string" },
+    "last_error": { "type": "string" }
+  },
+  "additionalProperties": true
+}

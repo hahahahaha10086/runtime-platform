@@ -1,0 +1,16 @@
+{
+  "run_id": "run-92ba365d",
+  "case_id": "FASTJSON2-DEPLOY-ANALYSIS",
+  "task_id": "deploy-deployment-execution-11cb34b1",
+  "phase": "deploy",
+  "task_type": "deployment-execution",
+  "status": "waiting_for_agent",
+  "retry_count": 0,
+  "retry_scope": "deploy",
+  "escalation_level": "none",
+  "instruction_path": "instructions/next_instruction.md",
+  "result_path": "results/result.json",
+  "started_at": "2026-04-11T00:58:28.358801+08:00",
+  "finished_at": "",
+  "last_error": ""
+}

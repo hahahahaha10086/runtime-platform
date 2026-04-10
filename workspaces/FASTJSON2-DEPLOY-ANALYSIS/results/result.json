@@ -1,0 +1,14 @@
+{
+  "task_id": "",
+  "status": "completed",
+  "summary": "Resolved the repeat-package failure in core by forcing maven-jar-plugin to recreate the jar before moditect runs. example-spring-test runtime validation remains successful.",
+  "findings": [],
+  "evidence": [],
+  "failure_reason": "",
+  "deploy_failure_category": "",
+  "verdict": "validated_with_fix",
+  "access_type": "",
+  "suggested_next_action": "",
+  "output_files": [],
+  "confidence": 0.0
+}

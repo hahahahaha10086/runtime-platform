@@ -1,0 +1,157 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Deployment Context Contract",
+  "type": "object",
+  "properties": {
+    "context_version": { "type": "integer" },
+    "project_root": { "type": "string" },
+    "target_project_name": { "type": "string" },
+    "target_environment": { "type": "string" },
+    "runtime_stack": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "deployment_status": {
+      "type": "string",
+      "enum": ["not_started", "collecting", "deployed", "ready", "blocked", "manual-review", "validated", "error"]
+    },
+    "deployment_strategy": { "type": "string" },
+    "selected_entrypoint": { "type": "string" },
+    "entrypoint_candidates": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "executed_entrypoint": { "type": "string" },
+    "listen_host": { "type": "string" },
+    "listen_port": { "type": ["integer", "null"] },
+    "base_url": { "type": "string" },
+    "pid": { "type": ["integer", "null"] },
+    "process_name": { "type": "string" },
+    "dependencies": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "auth": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "verification_ready": {
+      "type": "object",
+      "properties": {
+        "can_verify": { "type": "boolean" },
+        "reachable": { "type": "boolean" },
+        "requires_manual_review": { "type": "boolean" },
+        "preferred_validation_mode": { "type": "string" },
+        "reason": { "type": "string" },
+        "reason_code": { "type": "string" },
+        "suggested_next_action": { "type": "string" },
+        "blocking_requirements": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "evidence": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "deployment_status": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "blocked_actions": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "requires_manual_review": { "type": "boolean" },
+    "environment_confirmed": { "type": "boolean" },
+    "environment_compatibility": { "type": "string" },
+    "build_status": { "type": "string" },
+    "run_status": { "type": "string" },
+    "healthcheck_status": { "type": "string" },
+    "raw_evidence_locations": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "risk_notes": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "failure_category": {
+      "type": "string",
+      "description": "e.g., target-mismatch, recoverable-stopped-deployment, needs-harness-selection, precondition-not-met"
+    },
+    "wrong_assumption": { "type": "string" },
+    "correction_action": { "type": "string" },
+    "should_retry": { "type": "boolean" },
+    "deployment_subject_type": { "type": "string" },
+    "deploy_target_path": { "type": "string" },
+    "target_scope": { "type": "string" },
+    "subject_selection_reason": { "type": "string" },
+    "candidate_targets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "path": { "type": "string" },
+          "type": { "type": "string" },
+          "entrypoint": { "type": "string" },
+          "score": { "type": "number" },
+          "reason": { "type": "string" },
+          "selected": { "type": "boolean" },
+          "recoverability_status": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    },
+    "recoverability_status": { "type": "string" },
+    "historical_evidence": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "project_classification": {
+      "type": "object",
+      "additionalProperties": true
+    }
+  },
+  "anyOf": [
+    {
+      "title": "Legacy v1 shape",
+      "required": [
+        "environment_confirmed",
+        "target_environment",
+        "environment_compatibility",
+        "selected_entrypoint",
+        "blocked_actions",
+        "requires_manual_review",
+        "executed_entrypoint",
+        "build_status",
+        "run_status",
+        "healthcheck_status",
+        "raw_evidence_locations"
+      ]
+    },
+    {
+      "title": "Canonical v2 shape",
+      "required": [
+        "context_version",
+        "project_root",
+        "deployment_status",
+        "verification_ready",
+        "raw_evidence_locations"
+      ]
+    },
+    {
+      "title": "Canonical v3 shape",
+      "required": [
+        "context_version",
+        "project_root",
+        "deployment_status",
+        "verification_ready",
+        "deployment_subject_type",
+        "deploy_target_path",
+        "recoverability_status",
+        "raw_evidence_locations"
+      ]
+    }
+  ],
+  "additionalProperties": true
+}

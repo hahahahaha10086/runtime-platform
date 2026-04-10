@@ -1,0 +1,23 @@
+{
+  "case_id": "FASTJSON2-POC-VALIDATION",
+  "normalized_claim": "Validate vulnerability POCs in pocs/pocs and adjust them if needed",
+  "boundary_type": "deployment",
+  "preconditions": [],
+  "success_signals": [],
+  "validation_mode": "analysis",
+  "safety_level": "medium",
+  "state": "triaged",
+  "verdict": "inconclusive",
+  "value_rating": "",
+  "notes": [],
+  "retry_count": 0,
+  "escalation_level": "none",
+  "deploy_failure_category": "",
+  "access_type": "",
+  "source_materials": [
+    "Local vulnerability markdown",
+    "Local POC files",
+    "Runtime MCP environment probes"
+  ],
+  "last_result_status": "not_started"
+}

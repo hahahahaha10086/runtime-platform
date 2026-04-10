@@ -1,0 +1,21 @@
+{
+  "case_id": "CASE-FASTJSON2-20260410",
+  "normalized_claim": "Assess whether fastjson2 is deployed and deployment verification can be completed",
+  "boundary_type": "project-deployment-check",
+  "preconditions": [],
+  "success_signals": [],
+  "validation_mode": "blackbox",
+  "safety_level": "safe-probe",
+  "state": "parked",
+  "verdict": "inconclusive",
+  "value_rating": "",
+  "notes": [
+    "deploy parked: No standalone deployable entrypoint exists for this repository; a harness application is required before deployment and validation can proceed."
+  ],
+  "retry_count": 1,
+  "escalation_level": "none",
+  "deploy_failure_category": "precondition-not-met",
+  "access_type": "",
+  "source_materials": [],
+  "last_result_status": "blocked"
+}

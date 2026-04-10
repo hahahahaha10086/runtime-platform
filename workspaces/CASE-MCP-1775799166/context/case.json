@@ -1,0 +1,19 @@
+{
+  "case_id": "CASE-MCP-1775799166",
+  "normalized_claim": "Demo MCP orchestration flow",
+  "boundary_type": "",
+  "preconditions": [],
+  "success_signals": [],
+  "validation_mode": "blackbox",
+  "safety_level": "safe-probe",
+  "state": "confirmed",
+  "verdict": "confirmed",
+  "value_rating": "",
+  "notes": [],
+  "retry_count": 0,
+  "escalation_level": "none",
+  "deploy_failure_category": "",
+  "access_type": "blackbox",
+  "source_materials": [],
+  "last_result_status": "succeeded"
+}

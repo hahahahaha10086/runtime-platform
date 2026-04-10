@@ -1,0 +1,11 @@
+{
+  "task_id": "deploy-deployment-execution-b7d13766",
+  "status": "succeeded",
+  "summary": "deploy ok",
+  "findings": [],
+  "evidence": [],
+  "failure_reason": "",
+  "suggested_next_action": "proceed_to_validation",
+  "output_files": [],
+  "confidence": 0.9
+}

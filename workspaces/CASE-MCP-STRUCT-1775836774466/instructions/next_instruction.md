@@ -1,0 +1,24 @@
+# 下一步指令
+
+- task_id: deploy-deployment-execution-193b4105
+- phase: deploy
+- task_type: deployment-execution
+- objective: 执行选定的部署路径，并收集 deploy 证据。
+- required_inputs:
+  - context/case.json
+  - context/run.json
+  - context/deployment_context.yaml
+- recommended_skills:
+  - runtime-platform/skills/deploy/deploy-skill.md
+  - runtime-platform/capabilities/deploy/README.md
+  - runtime-platform/playbooks/deploy/deployment-decision.md
+  - runtime-platform/playbooks/deploy/failure-correction.md
+- constraints:
+  - 不要扩展到后续 phase。
+  - 不要在本轮内修改 case 状态或 retry 计数器。
+- stop_condition:
+  - 完成当前目标并写出要求的输出后立即停止。
+- output_contract: results/result.json
+- notes:
+  - 使用 runtime-platform contracts 作为结构化输出边界。
+  - 先查 deploy capabilities；只有在需要路径选择或修正时再查 deploy playbooks。

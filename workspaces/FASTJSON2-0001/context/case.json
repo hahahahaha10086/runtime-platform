@@ -1,0 +1,23 @@
+{
+  "case_id": "FASTJSON2-0001",
+  "normalized_claim": "ObjectReaderProvider.checkAutoType bypass and arbitrary class loading",
+  "boundary_type": "deploy",
+  "preconditions": [],
+  "success_signals": [],
+  "validation_mode": "whitebox",
+  "safety_level": "safe-probe",
+  "state": "triaged",
+  "verdict": "inconclusive",
+  "value_rating": "",
+  "notes": [],
+  "retry_count": 0,
+  "escalation_level": "none",
+  "deploy_failure_category": "",
+  "access_type": "",
+  "source_materials": [
+    "e:\\project\\fastjson2\\vuln-validation\\cases\\FASTJSON2-0001.yaml",
+    "e:\\project\\fastjson2\\pocs\\pocs\\ObjectReaderProvider_AutoType_Bypass_PoC.java",
+    "e:\\project\\fastjson2\\pocs\\pocs\\\u6f0f\u6d1e.md"
+  ],
+  "last_result_status": "succeeded"
+}

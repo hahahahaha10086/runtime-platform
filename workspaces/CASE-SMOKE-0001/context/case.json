@@ -1,0 +1,19 @@
+{
+  "case_id": "CASE-SMOKE-0001",
+  "normalized_claim": "",
+  "boundary_type": "",
+  "preconditions": [],
+  "success_signals": [],
+  "validation_mode": "blackbox",
+  "safety_level": "safe-probe",
+  "state": "confirmed",
+  "verdict": "confirmed",
+  "value_rating": "",
+  "notes": [],
+  "retry_count": 3,
+  "escalation_level": "whitebox",
+  "deploy_failure_category": "",
+  "access_type": "",
+  "source_materials": [],
+  "last_result_status": "succeeded"
+}

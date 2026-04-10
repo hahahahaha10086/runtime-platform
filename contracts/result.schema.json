@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Result Contract",
+  "type": "object",
+  "required": [
+    "task_id",
+    "status",
+    "summary",
+    "findings",
+    "evidence",
+    "suggested_next_action",
+    "output_files",
+    "confidence"
+  ],
+  "properties": {
+    "task_id": { "type": "string" },
+    "status": {
+      "type": "string",
+      "enum": ["succeeded", "failed", "blocked", "inconclusive"]
+    },
+    "summary": { "type": "string" },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["type", "key", "value"],
+        "properties": {
+          "type": { "type": "string" },
+          "key": { "type": "string" },
+          "value": {}
+        },
+        "additionalProperties": true
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["type", "path"],
+        "properties": {
+          "type": { "type": "string" },
+          "path": { "type": "string" },
+          "description": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    },
+    "failure_reason": { "type": "string" },
+    "deploy_failure_category": { "type": "string" },
+    "verdict": { "type": "string" },
+    "access_type": { "type": "string" },
+    "suggested_next_action": {
+      "type": "string",
+      "enum": [
+        "retry_same_phase",
+        "retry_with_adjustment",
+        "switch_deploy_strategy",
+        "proceed_to_validation",
+        "escalate_to_whitebox",
+        "request_manual_review",
+        "park_case",
+        "terminate_case"
+      ]
+    },
+    "output_files": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,48 @@
+context_version: 2
+project_root: E:\project\vuln-validation-model\runtime-platform\workspaces\CASE-MCP-STRUCT-1775836774466
+target_project_name: ''
+target_environment: ''
+runtime_stack: {}
+deployment_status: blocked
+deployment_strategy: ''
+selected_entrypoint: ''
+entrypoint_candidates: []
+executed_entrypoint: ''
+listen_host: 127.0.0.1
+listen_port: null
+base_url: ''
+pid: null
+process_name: ''
+dependencies: {}
+auth: {}
+verification_ready:
+  can_verify: false
+  reachable: false
+  requires_manual_review: false
+  preferred_validation_mode: blackbox
+  reason: ''
+  evidence: []
+  deployment_status: blocked
+blocked_actions: []
+requires_manual_review: false
+environment_confirmed: true
+environment_compatibility: unknown
+build_status: not_run
+run_status: not_started
+healthcheck_status: not_started
+raw_evidence_locations: []
+risk_notes: []
+failure_category: target-mismatch
+wrong_assumption: ''
+correction_action: ''
+should_retry: false
+deployment_subject_type: ''
+deploy_target_path: ''
+target_scope: ''
+candidate_targets:
+- path: E:/project/example-app
+  type: submodule-service
+recoverability_status: unknown
+historical_evidence: {}
+project_classification: {}
+subject_selection_reason: ''

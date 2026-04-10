@@ -1,0 +1,16 @@
+{
+  "run_id": "run-7039c5e2",
+  "case_id": "CASE-SMOKE-CONFIRM",
+  "task_id": "validate-whitebox-analysis-2e0b3db6",
+  "phase": "validate",
+  "task_type": "whitebox-analysis",
+  "status": "consumed",
+  "retry_count": 2,
+  "retry_scope": "whitebox",
+  "escalation_level": "whitebox",
+  "instruction_path": "instructions/next_instruction.md",
+  "result_path": "results/result.json",
+  "started_at": "2026-04-09T21:36:26.721204+08:00",
+  "finished_at": "2026-04-09T21:36:26.848000+08:00",
+  "last_error": ""
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "run-bootstrap",
+  "case_id": "CASE-0001",
+  "task_id": "",
+  "phase": "",
+  "task_type": "",
+  "status": "pending",
+  "retry_count": 0,
+  "retry_scope": "none",
+  "escalation_level": "none",
+  "instruction_path": "instructions/next_instruction.md",
+  "result_path": "results/result.json",
+  "started_at": "",
+  "finished_at": "",
+  "last_error": ""
+}

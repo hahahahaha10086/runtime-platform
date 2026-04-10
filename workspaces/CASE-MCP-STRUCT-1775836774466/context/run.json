@@ -1,0 +1,16 @@
+{
+  "run_id": "run-e8cd0576",
+  "case_id": "CASE-MCP-STRUCT-1775836774466",
+  "task_id": "deploy-deployment-execution-193b4105",
+  "phase": "deploy",
+  "task_type": "deployment-execution",
+  "status": "waiting_for_agent",
+  "retry_count": 0,
+  "retry_scope": "deploy",
+  "escalation_level": "none",
+  "instruction_path": "instructions/next_instruction.md",
+  "result_path": "results/result.json",
+  "started_at": "2026-04-10T23:59:35.226270+08:00",
+  "finished_at": "",
+  "last_error": ""
+}

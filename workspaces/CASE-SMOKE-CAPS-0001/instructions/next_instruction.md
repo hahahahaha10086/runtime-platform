@@ -1,0 +1,23 @@
+# Next Instruction
+
+- task_id: validate-whitebox-analysis-f60e5950
+- phase: validate
+- task_type: whitebox-analysis
+- objective: Perform one whitebox analysis round for case CASE-SMOKE-CAPS-0001 and capture structured findings.
+- required_inputs:
+  - context/case.json
+  - context/run.json
+  - context/deployment_context.yaml
+- recommended_skills:
+  - runtime-platform/skills/validate/validate-skill.md
+  - runtime-platform/capabilities/validate/README.md
+  - runtime-platform/playbooks/validate/whitebox-analysis.md
+- constraints:
+  - Do not expand into later phases.
+  - Do not change case state or retry counters inside this round.
+- stop_condition:
+  - Stop after completing the current objective and writing the required output.
+- output_contract: results/result.json
+- notes:
+  - Use runtime-platform contracts as the structured output boundary.
+  - Stay in whitebox for this round and focus on interceptor or mechanism analysis.

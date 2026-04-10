@@ -1,0 +1,13 @@
+[project]
+name = "runtime-platform-orchestrator"
+version = "0.1.0"
+description = "File-driven orchestrator for deployment and vulnerability validation"
+requires-python = ">=3.10"
+dependencies = [
+  "PyYAML>=6.0",
+  "mcp>=1.0"
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

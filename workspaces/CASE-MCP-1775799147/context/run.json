@@ -1,0 +1,16 @@
+{
+  "run_id": "run-a49616cb",
+  "case_id": "CASE-MCP-1775799147",
+  "task_id": "validate-blackbox-verification-0e278341",
+  "phase": "validate",
+  "task_type": "blackbox-verification",
+  "status": "waiting_for_agent",
+  "retry_count": 0,
+  "retry_scope": "blackbox",
+  "escalation_level": "blackbox",
+  "instruction_path": "instructions/next_instruction.md",
+  "result_path": "results/result.json",
+  "started_at": "2026-04-10T13:32:28.435855+08:00",
+  "finished_at": "",
+  "last_error": ""
+}

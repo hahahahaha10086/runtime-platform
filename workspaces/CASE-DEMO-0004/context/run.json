@@ -1,0 +1,16 @@
+{
+  "run_id": "run-be5f9893",
+  "case_id": "CASE-DEMO-0004",
+  "task_id": "validate-whitebox-analysis-4e6d7b28",
+  "phase": "validate",
+  "task_type": "whitebox-analysis",
+  "status": "waiting_for_agent",
+  "retry_count": 3,
+  "retry_scope": "whitebox",
+  "escalation_level": "whitebox",
+  "instruction_path": "instructions/next_instruction.md",
+  "result_path": "results/result.json",
+  "started_at": "2026-04-09T21:28:50.400561+08:00",
+  "finished_at": "",
+  "last_error": ""
+}

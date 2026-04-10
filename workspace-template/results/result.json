@@ -1,0 +1,14 @@
+{
+  "task_id": "",
+  "status": "inconclusive",
+  "summary": "",
+  "findings": [],
+  "evidence": [],
+  "failure_reason": "",
+  "deploy_failure_category": "",
+  "verdict": "",
+  "access_type": "",
+  "suggested_next_action": "retry_same_phase",
+  "output_files": [],
+  "confidence": 0.0
+}

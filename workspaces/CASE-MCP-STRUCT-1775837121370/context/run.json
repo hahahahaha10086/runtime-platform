@@ -1,0 +1,16 @@
+{
+  "run_id": "run-30574320",
+  "case_id": "CASE-MCP-STRUCT-1775837121370",
+  "task_id": "deploy-deployment-execution-cdcc1392",
+  "phase": "deploy",
+  "task_type": "deployment-execution",
+  "status": "waiting_for_agent",
+  "retry_count": 0,
+  "retry_scope": "deploy",
+  "escalation_level": "none",
+  "instruction_path": "instructions/next_instruction.md",
+  "result_path": "results/result.json",
+  "started_at": "2026-04-11T00:05:22.177200+08:00",
+  "finished_at": "",
+  "last_error": ""
+}

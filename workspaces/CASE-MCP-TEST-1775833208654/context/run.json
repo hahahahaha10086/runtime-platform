@@ -1,0 +1,16 @@
+{
+  "run_id": "run-bb1d10ba",
+  "case_id": "CASE-MCP-TEST-1775833208654",
+  "task_id": "deploy-deployment-execution-51311b6b",
+  "phase": "deploy",
+  "task_type": "deployment-execution",
+  "status": "waiting_for_agent",
+  "retry_count": 0,
+  "retry_scope": "deploy",
+  "escalation_level": "none",
+  "instruction_path": "instructions/next_instruction.md",
+  "result_path": "results/result.json",
+  "started_at": "2026-04-10T23:00:09.467138+08:00",
+  "finished_at": "",
+  "last_error": ""
+}
