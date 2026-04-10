@@ -1,85 +1,85 @@
-# Runtime Platform
+# 运行时平台 (Runtime Platform)
 
-`runtime-platform/` is the runtime skeleton for target-project local deployment and vulnerability validation.
+`runtime-platform/` 是用于目标项目本地部署和漏洞验证的运行时框架。
 
-The current v1 goal is not to pack all intelligence into a single prompt, but to split the system into clear responsibility layers:
+当前 v1 版本的日标不是将所有智能打包到一个大提示词中，而是将系统划分为明确的责任层：
 
-- `orchestrator/` handles state, retries, escalation, and terminal decisions
-- `contracts/` defines the structured protocol between phases
-- `skills/`, `capabilities/`, and `playbooks/` hold domain methods and execution guidance
-- `workspace-template/` and `workspaces/` hold runtime context, results, and evidence
+- `orchestrator/` 处理状态、重试、升级和终止决策
+- `contracts/` 定义各阶段之间的结构化协议
+- `skills/`、`capabilities/` 和 `playbooks/` 包含领域方法和执行指南
+- `workspace-template/` 和 `workspaces/` 保存运行时上下文、结果和证据
 
-## Directory Layout
+## 目录结构 (Directory Layout)
 
 - `capabilities/`
-  Atomic deploy / validate knowledge and capability guidance
+  原子级的部署 / 验证知识和能力指导
 - `contracts/`
-  Structured contracts such as `case`, `run`, `result`, and `deployment_context`
+  结构化契约，例如 `case`、`run`、`result` 和 `deployment_context`
 - `docs/`
-  Architecture, boundaries, migration notes, and usage guidance
+  架构、边界、迁移说明和使用指南
 - `orchestrator/`
-  Python runtime orchestration core
+  Python 运行时编排核心
 - `playbooks/`
-  Strategy hints for routing, failure interpretation, and whitebox analysis
+  关于路由、故障解释和白盒分析的策略提示
 - `skills/`
-  Runtime entry-point skills
+  运行时入口点技能
 - `workspace-template/`
-  Template for a single case workspace
+  单例工作空间 (case workspace) 模板
 - `workspaces/`
-  Runtime directories for demo or real cases
+  用于演示或实际案例的运行时目录
 
-## Core Loop
+## 核心循环 (Core Loop)
 
-v1 uses a file-driven single-case orchestration loop:
+v1 版本使用基于文件的单例编排循环：
 
-1. Initialize or recover a case workspace
-2. Read `context/case.json` and `context/run.json`
-3. Generate `instructions/next_instruction.md`
-4. Wait for an external agent or service to write `results/result.json`
-5. Consume the result and update state
-6. Decide retry, escalation, manual review, or terminal state
+1. 初始化或恢复案例工作空间 (case workspace)
+2. 读取 `context/case.json` 和 `context/run.json`
+3. 生成 `instructions/next_instruction.md`
+4. 等待外部智能体或服务写入 `results/result.json`
+5. 消耗结果并更新状态
+6. 决定重试、升级、人工审核或进入终止状态
 
-## Key Docs
+## 核心文档 (Key Docs)
 
 - `docs/architecture-compass-zh.md`
-  Chinese architecture and planning overview
+  架构和规划概述
 - `docs/deployment-context-contract-zh.md`
-  Versioned `deployment_context` contract, bridge fields, and compatibility rules
+  版本化的 `deployment_context` 契约、桥接字段和兼容性规则
 - `docs/human-agent-service-architecture-zh.md`
-  Role architecture for human / agent / orchestrator / MCP / deploy / validate
+  人员 / 智能体 / 编排器 / MCP / 部署 / 验证的角色架构
 - `docs/progress-compass-zh.md`
-  Chinese progress and follow-up planning overview
+  进度和后续规划概述
 - `docs/runtime-orchestrator.md`
-  Runtime control boundaries
+  运行时控制边界
 - `docs/service-storage-architecture-zh.md`
-  Service-era database, artifact storage, and workspace layering
+  服务时代的数据库、制品存储和工作空间分层
 - `docs/sqlite-schema-draft-zh.md`
-  SQLite-first database schema draft
+  优先使用 SQLite 的数据库架构草案
 - `docs/skill-boundaries-v1.md`
-  Responsibility boundaries between skills, playbooks, and orchestrator
+  技能、剧本和编排器之间的责任边界
 - `docs/migration-map.md`
-  High-level mapping from the old structure to the new one
+  从旧结构到新结构的高级映射
 - `docs/deploy-migration-map.md`
-  Deploy-side migration map
+  部署侧的迁移映射
 - `docs/validate-migration-map.md`
-  Validate-side migration map
+  验证侧的迁移映射
 - `docs/quickstart-usage.md`
-  Runtime usage and quick-start guidance
+  运行时使用和快速上手指南
 
-## Current Positioning
+## 当前定位 (Current Positioning)
 
-`runtime-platform` is currently closer to an `agent-native controlled runtime` than to a final unattended platform.
+`runtime-platform` 目前更接近于一个“智能体原生的受控运行时 (agent-native controlled runtime)”，而不是一个最终的无人值守平台。
 
-It already has the following foundations:
+它已具备以下基础：
 
-- structured `case / run / result` contracts
-- deploy-to-validate stage progression
-- blackbox retry and whitebox escalation
-- terminal states such as `manual-review`, `parked`, `confirmed`, and `rejected`
+- 结构化的 `case / run / result` 契约
+- 从部署到验证的阶段推进
+- 黑盒重试和白盒升级
+- 诸如 `manual-review`（人工审核）、`parked`（搁置）、`confirmed`（已确认）和 `rejected`（已拒绝）等终止状态
 
-The natural next steps are:
+自然的下一步计划是：
 
-1. Stabilize `deployment_context` so deploy produces context directly consumable by validate
-2. Strengthen orchestrator state and escalation control
-3. Service-ify deploy / validate capabilities incrementally
-4. Expose the resulting capabilities as standardized MCP tools
+1. 稳定 `deployment_context`，以便部署环节生成的上下文可以直接被验证环节使用
+2. 加强编排器状态和升级控制
+3. 逐步将部署 / 验证能力服务化
+4. 将产生的能力作为标准化的 MCP 工具公开
